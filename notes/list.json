@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "sample-note",
+    "title": "[샘플] 학습 노트 작성 및 업로드 가이드",
+    "category": "C++",
+    "date": "2026-12-16",
+    "summary": "표준 Markdown으로 공부 노트를 쓰고 웹사이트에 올리는 예시 문서입니다.",
+    "file": "sample-note.md"
+  }
+]
