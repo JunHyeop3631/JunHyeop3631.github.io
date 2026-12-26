@@ -1,11 +1,11 @@
 [
   {
     "slug": "csharp-boxing-unboxing",
-    "title": "3.4.6　박싱과 언박싱",
+    "title": "박싱과 언박싱",
     "category": "C#",
     "date": "2026-12-26",
-    "summary": "『이것이 C#이다』 3판 · 3.4 기본 데이터 형식",
-    "file": "csharp-boxing-unboxing.md?v=43960f7"
+    "summary": "출처　『이것이 C#이다』 3판 · 3.4 기본 데이터 형식 · 3.4.6 박싱과 언박싱",
+    "file": "csharp-boxing-unboxing.md?v=0df3e007"
   },
   {
     "slug": "sample-note",
