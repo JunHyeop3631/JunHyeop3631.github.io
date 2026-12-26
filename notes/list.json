@@ -1,10 +1,10 @@
 [
   {
     "slug": "csharp-boxing-unboxing",
-    "title": "C# 박싱과 언박싱, object에 담아 둔 점수는 왜 그대로일까?",
+    "title": "3.4.6　박싱과 언박싱",
     "category": "C#",
     "date": "2026-12-26",
-    "summary": "게임 점수 예제로 값 복사와 참조 복사의 차이, 언박싱 시 형식이 일치해야 하는 이유, List<int>로 피할 수 있는 할당을 살펴본다.",
+    "summary": "『이것이 C#이다』 3판 · 3.4 기본 데이터 형식",
     "file": "csharp-boxing-unboxing.md"
   },
   {
